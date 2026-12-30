@@ -1,0 +1,7 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+# Preserve the original bytes checked by tools/verify_results.py.
+results_paper/** -text
+results_paper/README.md text eol=lf

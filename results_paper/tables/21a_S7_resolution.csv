@@ -1,0 +1,6 @@
+dataset,categories,metric,px512_all,px768_all,px768_last,px768_none,seed,status_512_all,status_768_all,status_768_last_none
+MVTec-AD,5,P-AUPR,59.28,59.10,,,0,legacy_aggregate,legacy_aggregate,
+VisA,12,P-AUPR,45.77,50.84,51.78,53.20,0,legacy_aggregate,legacy_aggregate,verified_category_records
+VisA,12,I-AUROC,,,94.97,95.05,0,,,verified_category_records
+Real-IAD C1,5,P-AUPR,50.30,,59.71,60.21,0,legacy_aggregate,,legacy_aggregate
+Real-IAD C1,5,I-AUROC,90.62,,90.09,90.02,0,legacy_aggregate,,legacy_aggregate

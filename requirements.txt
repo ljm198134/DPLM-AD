@@ -1,0 +1,17 @@
+# Install a compatible torch and torchvision pair for your device first.
+-r requirements-analysis.txt
+torch>=2.6
+torchvision>=0.21
+opencv-python-headless>=4.10
+Pillow>=10
+scikit-learn>=1.5
+kornia>=0.8
+tqdm>=4.66
+einops>=0.8
+safetensors>=0.4
+tabulate>=0.9
+matplotlib>=3.9
+pytest>=8
+# Additional DINOv2 / alternative feature backends
+transformers>=4.48,<5
+timm>=1.0.20

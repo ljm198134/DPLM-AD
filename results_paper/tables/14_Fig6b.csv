@@ -1,0 +1,13 @@
+regime,projection,N,I_AUROC,agreement_pct
+Non-Stationary Multi-Part,No-Proj (s=0),3,75.5157614050,11.8509339080
+Non-Stationary Multi-Part,Rand-Proj (s=32),3,75.5294017277,12.2159662356
+Non-Stationary Multi-Part,INSID3-Noise (s=32),3,95.0559491683,91.4708097611
+Non-Stationary Multi-Part,Ours-LowFreq (s=32),3,94.7742071821,89.0485362787
+Stationary Texture,No-Proj (s=0),2,99.8245614035,7.6123230439
+Stationary Texture,Rand-Proj (s=32),2,99.8245614035,7.8090122768
+Stationary Texture,INSID3-Noise (s=32),2,99.6491228070,31.3467384281
+Stationary Texture,Ours-LowFreq (s=32),2,99.8245614035,32.9333771440
+Strictly Aligned Object,No-Proj (s=0),1,59.6666666667,14.7558593750
+Strictly Aligned Object,Rand-Proj (s=32),1,60.7083333333,14.4807942708
+Strictly Aligned Object,INSID3-Noise (s=32),1,70.6666666667,87.0507812500
+Strictly Aligned Object,Ours-LowFreq (s=32),1,78.3750000000,87.3600260417
