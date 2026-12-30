@@ -78,4 +78,15 @@ The [results index](results_paper/README.md#license-and-attribution) identifies 
 
 ## Attribution
 
-Please cite the [DPLM-AD preprint](https://arxiv.org/abs/2611.35541) and the applicable datasets and baselines. This work builds on [SubspaceAD](https://github.com/CLendering/SubspaceAD). The included LSAD implementation was developed for these comparisons.
+This work builds on [SubspaceAD](https://github.com/CLendering/SubspaceAD). The included LSAD implementation was developed for these comparisons.
+If you find this code or our work helpful in your research, please consider citing our paper:
+
+> **DPLM-AD** by Jianming Liu and Fan Xu ([arXiv:2611.35541](https://arxiv.org))
+
+```bibtex
+@article{liu2026dplm,
+  title={...},
+  author={Liu, Jianming and Xu, Fan},
+  journal={arXiv preprint arXiv:2611.35541},
+  year={2026}
+}
