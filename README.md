@@ -81,7 +81,7 @@ The [results index](results_paper/README.md#license-and-attribution) identifies 
 This work builds on [SubspaceAD](https://github.com/CLendering/SubspaceAD). The included LSAD implementation was developed for these comparisons.
 If you find this code or our work helpful in your research, please consider citing our paper:
 
-> **DPLM-AD** by Jianming Liu and Fan Xu ([arXiv:2611.35541](https://arxiv.org))
+> **DPLM-AD** by Jianming Liu, Fanhong Zeng, Fan Xu, Weihuang Nie ([arXiv:2611.35541](https://arxiv.org))
 
 ```bibtex
 @article{liu2026dplm,
