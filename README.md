@@ -85,7 +85,7 @@ If you find this code or our work helpful in your research, please consider citi
 
 ```bibtex
 @article{liu2026dplm,
-  title={...},
+  title={Position-Debiased Piecewise-Linear Manifolds for Training-Free Few-Shot Anomaly Detection},
   author={Liu, Jianming and Xu, Fan},
   journal={arXiv preprint arXiv:2611.35541},
   year={2026}
